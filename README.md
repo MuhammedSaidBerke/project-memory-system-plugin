@@ -5,7 +5,7 @@ remembers the one before. This plugin keeps what the project knows in plain Mark
 and why, what was tried and did not work, and what comes next. A new session reads a small core and goes on
 from there.
 
-*Türkçe kısa anlatım [aşağıda](#türkçe).*
+*Türkçe kısa anlatım [aşağıda](#türkçe), ayrıntılı kullanım rehberi: [REHBER.md](REHBER.md).*
 
 ## What it does
 
@@ -51,7 +51,9 @@ claude plugin install project-memory-system@project-memory-system
 Commands work in any language (Turkish: `kurulum`, `devam`, `ara kayıt`, `kapanış`). Before a close is saved,
 Claude shows you the list of changes and waits for your approval.
 
-Try it in a small project first.
+Try it in a small project first. **Close before the context is compacted:** after a compaction, early details of
+the session may be gone. The full guide, with advice and common problems, is [REHBER.md](REHBER.md) (in Turkish);
+give it to Claude and ask your questions in your own language.
 
 ## Good to know
 
@@ -89,3 +91,6 @@ eder: kararlar, denenip olmayanlar ve sıradaki adımlar proje klasöründe düz
 Python 3.9 ya da daha yenisi gerekir. Hafıza senin sözlerini aynen saklar; deposunu private tut. Ticari
 olmayan kullanım ücretsizdir, dağıtmak ve değiştirmek serbest değildir ([lisans](LICENSE.md)). Önce küçük bir
 projede dene.
+
+Ayrıntılar, tavsiyeler ve sorun çözümleri [REHBER.md](REHBER.md) dosyasında. Onu Claude'a verip "bunu oku, bana
+anlat" diyebilirsin.
