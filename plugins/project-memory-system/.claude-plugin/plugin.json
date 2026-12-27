@@ -1,0 +1,10 @@
+{
+  "name": "project-memory-system",
+  "description": "Keeps what a project decided, tried and plans next in files, so every new chat or Claude Code session continues where the last one stopped",
+  "author": {
+    "name": "Muhammed Said Berke Darığa"
+  },
+  "homepage": "https://github.com/MuhammedSaidBerke/project-memory-system-plugin",
+  "repository": "https://github.com/MuhammedSaidBerke/project-memory-system-plugin",
+  "license": "LicenseRef-PolyForm-Strict-1.0.0"
+}

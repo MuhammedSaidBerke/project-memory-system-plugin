@@ -1,0 +1,14 @@
+{
+  "name": "project-memory-system",
+  "description": "Project memory for Claude: long projects continue across chats and Claude Code sessions",
+  "owner": {
+    "name": "Muhammed Said Berke Darığa"
+  },
+  "plugins": [
+    {
+      "name": "project-memory-system",
+      "source": "./plugins/project-memory-system",
+      "description": "Keeps what a project decided, tried and plans next in files, so every new chat or Claude Code session continues where the last one stopped"
+    }
+  ]
+}
